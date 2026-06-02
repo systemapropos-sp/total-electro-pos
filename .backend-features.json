@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "features": ["auth","db"],
+  "app_id": "19e8a6ee-d162-8d2e-8000-0000e7d1f141",
+  "initialized_at": "2026-06-02T23:22:00Z"
+}
